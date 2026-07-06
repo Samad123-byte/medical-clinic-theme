@@ -192,3 +192,7 @@ GitHub: https://github.com/Samad123-byte
 ## License
 
 This project is intended for educational and portfolio purposes.
+
+## 🌐 Live Demo
+
+https://medicalclinic.rf.gd
